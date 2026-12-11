@@ -59,7 +59,7 @@ Consider the following simple example:
 
 **Question:** Derive a mathematical recurrence relation for $OPT(W)$, the maximum value you can pack into a knapsack of capacity $W$, based on the naive recursive algorithm. Be sure to state your base case(s) and explain how you arrived at your formula.
 
-*Your Answer:*
+*Your Answer:* 0 if $W$ = 0 and $1<= i <= n$, $wi <= W$ max of $vi + OPT(W - wi) $ if $W$ > 0
 
 
 ## Part 5: Bottom-Up Dynamic Programming
@@ -70,7 +70,7 @@ Instead of using the slow recursive approach, we can build a table bottom-up.
 
 | Capacity ($W$) | Optimal Value ($OPT$) | Item Chosen |
 |:---:|:---|:---|
-| **0** | | |
+| **0** | 0 | None |
 | **1** | | |
 | **2** | | |
 | **3** | | |
